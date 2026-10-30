@@ -14,7 +14,7 @@ func _ready() -> void:
 		_gertrude.texture = ImageTexture.create_from_image(Globals.painting)
 
 	_prenom.text = _prenom.text.replace("[Prénom]", Globals.cool_name)
-	_mort.text = "n'est plus là, mais vous avez eu l'occasion de garder ses souvenirs avec vous. Lui avez-vous fait une place dans votre vie bien remplie ?"
+	_mort.text = _replace_desc("[Prénom] n'est plus là, mais vous avez eu l'occasion de garder ses souvenirs avec vous. Lui avez-vous fait une place dans votre vie bien remplie ?")
 
 func _on_button_pressed() -> void:
 	$ColorRect.mouse_filter = MOUSE_FILTER_STOP
@@ -24,3 +24,9 @@ func _on_button_pressed() -> void:
 		await get_tree().create_timer(2).timeout
 		get_tree().change_scene_to_file("res://scenes/house.tscn")
 	)
+
+
+func _replace_desc(desc: String) -> String:
+	var new_desc = desc.replace("[Prénom]", "[wave amp=20.0 freq=5.0 connected=1][b][color=deep_sky_blue]" + Globals.cool_name + "[/color][/b][/wave]")
+	new_desc = new_desc.replace("[Pronom]", Globals.pronouns)
+	return new_desc

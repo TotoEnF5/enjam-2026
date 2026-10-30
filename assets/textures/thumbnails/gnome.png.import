@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dsup23oei0cod"
-path="res://.godot/imported/Gnome.png-bc7c79a0203aed375d192818d833b581.ctex"
+path="res://.godot/imported/gnome.png-3e6e6c3f1f6d140a46cf525c33ca3742.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/textures/thumbnails/Gnome.png"
-dest_files=["res://.godot/imported/Gnome.png-bc7c79a0203aed375d192818d833b581.ctex"]
+source_file="res://assets/textures/thumbnails/gnome.png"
+dest_files=["res://.godot/imported/gnome.png-3e6e6c3f1f6d140a46cf525c33ca3742.ctex"]
 
 [params]
 

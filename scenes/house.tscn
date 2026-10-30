@@ -131,12 +131,12 @@ is_floor = false
 is_wall = true
 
 [node name="SnapPoint25" parent="Snappers" unique_id=1397095543 instance=ExtResource("3_wcu0q")]
-transform = Transform3D(0.18265237, 0, -0.98317826, 0, 1, 0, 0.98317826, 0, 0.18265237, -2.93958, 10.06735, 8.469463)
+transform = Transform3D(-0.18265246, 0, 0.98317826, 0, 1, 0, -0.98317826, 0, -0.18265246, -2.93958, 10.06735, 8.469463)
 is_floor = false
 is_wall = true
 
 [node name="SnapPoint22" parent="Snappers" unique_id=533618146 instance=ExtResource("3_wcu0q")]
-transform = Transform3D(0.19751564, 0, -0.98030025, 0, 1, 0, 0.98030025, 0, 0.19751564, 6.230008, 9.963909, 8.493095)
+transform = Transform3D(-0.1975157, 0, 0.9803001, 0, 1, 0, -0.9803001, 0, -0.1975157, 6.230008, 9.963909, 8.493095)
 is_floor = false
 is_wall = true
 
